@@ -6,7 +6,7 @@ Claude 데스크톱 앱(Code 탭)에 열어 둔 세션들이 지금 무엇을 �
 
 ## 받기
 
-[최신 릴리스](https://github.com/chrisjo-dev/agent-monitor/releases/latest)에서 `SessionBoard-<버전>.dmg`를 받습니다.
+[최신 릴리스](https://github.com/chrisjo-dev/agent-monitor/releases/latest)에서 `AgentMonitor-<버전>.dmg`를 받습니다.
 
 ## 설치
 
@@ -15,7 +15,7 @@ Claude 데스크톱 앱(Code 탭)에 열어 둔 세션들이 지금 무엇을 �
 3. 시스템 설정 > 개인정보 보호 및 보안을 열고 아래쪽의 "그래도 열기"를 누른 뒤, 한 번 더 "열기"를 누릅니다.
    - 터미널이 편하면 대신 아래 한 줄로 풀어도 됩니다.
      ```bash
-     xattr -dr com.apple.quarantine /Applications/SessionBoard.app
+     xattr -dr com.apple.quarantine "/Applications/Agent Monitor.app"
      ```
 4. 상태 판정에 명령줄 개발자 도구의 `python3`를 씁니다. 없으면 macOS가 설치 창을 띄우니 "설치"를 누릅니다(직접 깔려면 `xcode-select --install`).
 
