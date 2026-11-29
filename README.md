@@ -6,7 +6,7 @@ Claude 데스크톱 앱(Code 탭)에 열어 둔 세션들이 지금 무엇을 �
 
 ## 받기
 
-[최신 릴리스](https://github.com/chrisjo-dev/session-board-releases/releases/latest)에서 `SessionBoard-<버전>.dmg`를 받습니다.
+[최신 릴리스](https://github.com/chrisjo-dev/agent-monitor/releases/latest)에서 `SessionBoard-<버전>.dmg`를 받습니다.
 
 ## 설치
 
