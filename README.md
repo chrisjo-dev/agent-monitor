@@ -13,6 +13,9 @@ Claude 데스크톱 앱(Code 탭)과 터미널의 Claude Code CLI 세션을 함�
 <a href="media/agent-monitor.mp4">소개 영상(mp4)</a>
 </p>
 
+<p align="center"><img src="media/menubar.gif" width="800" alt="메뉴 막대의 얼굴: 쉬고, 글을 읽고, 통 튀고, 납작해지고, X가 되는 모습"></p>
+<p align="center"><sub>메뉴 막대의 작은 얼굴이 세션 상태에 따라 표정을 바꿉니다. 굳이 창을 열지 않아도 흘끗 보면 압니다.</sub></p>
+
 <p align="center"><img src="media/monitor-tiles-dark.gif" width="640" alt="타일 보기: 상태가 바뀐 세션의 칸으로 다가가 빛나는 모습"></p>
 <p align="center"><sub>세션이 답을 기다리고, 멈추고, 끝나고, 터미널에서 열리는 순간이 칸마다 바로 보입니다.</sub></p>
 
@@ -48,7 +51,9 @@ Claude 데스크톱 앱(Code 탭)과 터미널의 Claude Code CLI 세션을 함�
 
 <p align="center"><img src="media/tiles.png" width="880" alt="타일 보기, 밝게와 어둡게"></p>
 
-**접어 두기**: 평소에는 한 줄 캡슐로 접어 두고 숫자만 봐도 됩니다. 메뉴 막대의 작은 얼굴도 답을 기다리는 세션이 있으면 주황 점과 개수를, 멈춘 세션이 있으면 빨간 점과 개수를 띄웁니다.
+**메뉴 막대 얼굴**: 조용하면 눈을 감고 숨 쉬듯 쉬고, 일하는 중에는 글을 읽듯 눈이 한 줄씩 움직입니다. 처음 보는 질문이 오면 한 번 통 튀어 오르고, 답을 기다리는 세션 수가 주황 점과 함께 붙습니다. 멈춘 것 같으면 눈이 납작해지고, 오류로 멈춰 다시 시켜야 하면 X 눈이 됩니다(빨간 점과 개수). 손쉬운 사용의 "동작 줄이기"를 켜면 움직이지 않습니다. 얼굴 모양은 설정에서 방울, 동그라미, 고리, 고양이, 픽셀 로봇, 파형 가운데 고릅니다.
+
+**접어 두기**: 평소에는 떠 있는 창을 한 줄 캡슐로 접어 두고 숫자만 봐도 됩니다.
 
 <p align="center"><img src="media/collapsed.png" width="440" alt="한 줄로 접은 창"></p>
 
