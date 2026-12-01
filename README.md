@@ -13,7 +13,7 @@ Claude 데스크톱 앱(Code 탭)과 터미널의 Claude Code CLI 세션을 함�
 <a href="media/agent-monitor.mp4">소개 영상(mp4)</a>
 </p>
 
-<p align="center"><img src="media/menubar.gif" width="800" alt="메뉴 막대의 얼굴: 쉬고, 글을 읽고, 통 튀고, 납작해지고, X가 되는 모습"></p>
+<p align="center"><img src="media/menubar.gif" width="800" alt="메뉴 막대의 얼굴: 쉬고, 글을 읽고, 새 질문마다 통통 튀고, 납작해지고, X가 되는 모습"></p>
 <p align="center"><sub>메뉴 막대의 작은 얼굴이 세션 상태에 따라 표정을 바꿉니다. 굳이 창을 열지 않아도 흘끗 보면 압니다.</sub></p>
 
 <p align="center"><img src="media/monitor-tiles-dark.gif" width="640" alt="타일 보기: 상태가 바뀐 세션의 칸으로 다가가 빛나는 모습"></p>
