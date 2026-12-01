@@ -10,10 +10,11 @@ Claude 데스크톱 앱(Code 탭)과 터미널의 Claude Code CLI 세션을 함�
 <p align="center">
 <a href="https://github.com/chrisjo-dev/agent-monitor/releases/latest"><b>최신 버전 받기</b></a>
 &nbsp;&nbsp;|&nbsp;&nbsp;
-<a href="media/agent-monitor.mp4">영상 크게 보기(mp4)</a>
+<a href="media/agent-monitor.mp4">소개 영상(mp4)</a>
 </p>
 
-<p align="center"><img src="media/agent-monitor.gif" width="880" alt="Agent Monitor 소개 영상: 캡슐, 목록, 타일, 어두운 모드"></p>
+<p align="center"><img src="media/monitor-tiles-dark.gif" width="640" alt="타일 보기: 상태가 바뀐 세션의 칸으로 다가가 빛나는 모습"></p>
+<p align="center"><sub>세션이 답을 기다리고, 멈추고, 끝나고, 터미널에서 열리는 순간이 칸마다 바로 보입니다.</sub></p>
 
 ## 무엇을 해 주나요
 
@@ -33,7 +34,15 @@ Claude 데스크톱 앱(Code 탭)과 터미널의 Claude Code CLI 세션을 함�
 
 **목록 보기**: 화면 오른쪽 위에 떠 있는 창입니다. 답 기다림, 멈춤 의심, 새로 끝남, 일하는 중, 터미널에서 열림, 끝남 순으로 급한 것부터 위에 나뉩니다.
 
-<p align="center"><img src="media/list.png" width="440" alt="목록 보기"></p>
+<p align="center"><img src="media/monitor-list-dark.gif" width="440" alt="목록 보기: 상태가 바뀐 줄로 다가가 빛나는 모습"></p>
+
+<details>
+<summary>밝은 모드로 보기</summary>
+<p align="center">
+<img src="media/monitor-tiles.gif" width="640" alt="밝은 모드 타일 보기"><br><br>
+<img src="media/monitor-list.gif" width="440" alt="밝은 모드 목록 보기">
+</p>
+</details>
 
 **타일 보기**: 세션을 칸으로 봅니다. 상태, 마지막으로 답한 모델, 지난 시간, 폴더가 칸마다 있고, 답 기다림과 멈춤은 색 테두리로 눈에 띕니다. 밝은 모드와 어두운 모드를 따릅니다.
 
